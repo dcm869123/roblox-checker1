@@ -1,0 +1,17 @@
+{
+  "name": "roblox-checker1",
+  "version": "1.0.0",
+  "description": "Web kiểm tra thông tin Roblox",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Lam",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.0",
+    "node-fetch": "^3.3.2",
+    "cors": "^2.8.5"
+  }
+}
